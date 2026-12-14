@@ -173,7 +173,7 @@ const K=[
  ['pad','#53fc18','ألعاب شات','الشات بيلعب ويكسب مع بعض في اللايف']
 ];
 document.getElementById('perks').innerHTML=K.map((k,i)=>'<'+(i===0&&SHOP?'a href="'+SHOP+'" target="_blank" rel="noopener"':'div')+' class="pk" style="border-color:'+k[1]+'66;box-shadow:0 0 26px '+k[1]+'22"><div class="ic" style="background:'+k[1]+'1f">'+s(k[0],k[1])+'</div><div><b>'+k[2]+'</b><p>'+k[3]+'</p></div></'+(i===0&&SHOP?'a':'div')+'>').join('');
-if(SHOP){const sh=document.getElementById('shop');sh.href=SHOP;sh.classList.add('on')}
+if(SHOP){const sh=document.getElementById('shop');sh.href=SHOP;sh.classList.add('on');sh.style.margin='0';document.getElementById('perks').children[0].after(sh)}
 document.querySelectorAll('.t').forEach((e,i)=>{e.style.animationDelay=(-i*.8)+'s';e.firstChild.style.animationDelay=(-i*.5)+'s'});
 document.querySelectorAll('.pk').forEach((e,i)=>{e.style.setProperty('--d',(i*1.1)+'s');e.querySelector('svg').style.animationDelay=(i*1.1)+'s'});
 document.getElementById('yr').textContent=new Date().getFullYear();
