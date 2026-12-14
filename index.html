@@ -100,15 +100,18 @@ footer{position:relative;z-index:1;text-align:center;color:#6f789a;font-size:13p
 @keyframes rip{to{transform:scale(22);opacity:0}}
 .cta .spark{position:absolute;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:var(--g2);box-shadow:0 0 8px var(--g);pointer-events:none;z-index:4;animation:spark .55s ease-out forwards}
 @keyframes spark{from{opacity:1;transform:translate(0,0) scale(1)}to{opacity:0;transform:translate(var(--x),var(--y)) scale(.4)}}
-.vw{display:none;align-items:center;gap:6px;padding:4px 10px;border-radius:99px;background:#07110a;color:var(--g2);font-size:14px;font-weight:800;line-height:1}
-.vw::before{content:"";width:8px;height:8px;border-radius:50%;background:#ff3b3b;box-shadow:0 0 8px #ff3b3b;animation:pl 1.2s ease-in-out infinite}
-.watch.live .vw{display:inline-flex}
+.vw{display:none;flex-basis:100%;justify-content:center}
+.vw i{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:99px;background:#07110a;color:var(--g2);font-style:normal;font-size:14px;font-weight:800;line-height:1}
+.vw i::before{content:"";width:8px;height:8px;border-radius:50%;background:#ff3b3b;box-shadow:0 0 8px #ff3b3b;animation:pl 1.2s ease-in-out infinite}
+.watch.live{flex-wrap:wrap;row-gap:7px;padding-top:10px;padding-bottom:10px}
+.watch.live .vw{display:flex}
+#wtx{white-space:nowrap}
 .shop{display:none;align-items:center;justify-content:center;gap:8px;margin:12px auto 0;width:100%;min-height:54px;padding:10px 16px;border-radius:16px;border:1.5px solid #ffd23f99;background:linear-gradient(90deg,#ffd23f22,#ffd23f10);color:#ffe27a;font-weight:900;font-size:17px;text-align:center}
 .shop.on{display:flex}
 .shop svg{width:22px;height:22px;flex:none}
 a.pk{color:inherit;text-decoration:none}
 @media(hover:hover){.shop:hover{background:#ffd23f2e}}
-@media(max-width:380px){.shop{font-size:15px;min-height:50px}.vw{font-size:12.5px;padding:3px 8px}}
+@media(max-width:380px){.shop{font-size:15px;min-height:50px}.vw i{font-size:13px}}
 </style>
 </head>
 <body>
@@ -123,7 +126,7 @@ a.pk{color:inherit;text-decoration:none}
  <svg class="cur" id="cur" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.5 19 13.4l-6.6 1 3.7 6.6-2.6 1.4-3.6-6.7L5 20.3Z" fill="#fff" stroke="#0b1a10" stroke-width="1.3" stroke-linejoin="round"/></svg>
  <a class="watch" href="https://kick.com/magdeon" target="_blank" rel="noopener">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 3h6v4h2V5h2V3h8v6h-2v2h-2v2h2v2h2v6h-8v-2h-2v-2H9v4H3z"/></svg>
-  <span id="wtx">تعالى اللايف على كيك</span><span class="vw" id="vw"></span>
+  <span id="wtx">تعالى اللايف على كيك</span><span class="vw"><i id="vw"></i></span>
  </a></div>
 
  <nav class="grid" id="grid" aria-label="الحسابات"></nav>
